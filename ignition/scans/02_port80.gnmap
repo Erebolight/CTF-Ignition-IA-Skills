@@ -1,0 +1,4 @@
+# Nmap 7.99 scan initiated Tue Jul 14 23:21:23 2026 as: /usr/lib/nmap/nmap --privileged -p80 -sC -sV -oA scans/02_port80 ignition.htb
+Host: 10.129.1.27 (ignition.htb)	Status: Up
+Host: 10.129.1.27 (ignition.htb)	Ports: 80/open/tcp//http//nginx 1.14.2/
+# Nmap done at Tue Jul 14 23:21:35 2026 -- 1 IP address (1 host up) scanned in 12.58 seconds

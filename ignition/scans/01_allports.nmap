@@ -1,0 +1,8 @@
+# Nmap 7.99 scan initiated Tue Jul 14 23:15:36 2026 as: /usr/lib/nmap/nmap --privileged -p- --min-rate 2000 -T4 -oA scans/01_allports ignition.htb
+Nmap scan report for ignition.htb (10.129.1.27)
+Host is up (0.11s latency).
+Not shown: 65534 closed tcp ports (reset)
+PORT   STATE SERVICE
+80/tcp open  http
+
+# Nmap done at Tue Jul 14 23:15:55 2026 -- 1 IP address (1 host up) scanned in 19.30 seconds

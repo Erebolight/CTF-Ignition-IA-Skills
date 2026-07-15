@@ -1,0 +1,6 @@
+admin:qwerty123 -> dashboard=302
+admin:admin123 -> dashboard=200
+admin:password1 -> dashboard=200
+admin:iloveyou1 -> dashboard=200
+admin:Password123 -> dashboard=200
+admin:Magento123 -> dashboard=200

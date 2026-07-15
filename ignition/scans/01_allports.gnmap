@@ -1,0 +1,4 @@
+# Nmap 7.99 scan initiated Tue Jul 14 23:15:36 2026 as: /usr/lib/nmap/nmap --privileged -p- --min-rate 2000 -T4 -oA scans/01_allports ignition.htb
+Host: 10.129.1.27 (ignition.htb)	Status: Up
+Host: 10.129.1.27 (ignition.htb)	Ports: 80/open/tcp//http///	Ignored State: closed (65534)
+# Nmap done at Tue Jul 14 23:15:55 2026 -- 1 IP address (1 host up) scanned in 19.30 seconds

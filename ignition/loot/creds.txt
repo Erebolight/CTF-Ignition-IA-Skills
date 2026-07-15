@@ -1,0 +1,6 @@
+# HTB Ignition — credenciales y flag
+Fecha: 2026-07-14
+
+Admin Magento: admin:qwerty123
+Panel: http://ignition.htb/admin/
+Flag (dashboard): 797d6c988d9dc5865e010b9410f247e0

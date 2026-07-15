@@ -1,0 +1,11 @@
+# Nmap 7.99 scan initiated Tue Jul 14 23:21:23 2026 as: /usr/lib/nmap/nmap --privileged -p80 -sC -sV -oA scans/02_port80 ignition.htb
+Nmap scan report for ignition.htb (10.129.1.27)
+Host is up (0.082s latency).
+
+PORT   STATE SERVICE VERSION
+80/tcp open  http    nginx 1.14.2
+|_http-title: Home page
+|_http-server-header: nginx/1.14.2
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Tue Jul 14 23:21:35 2026 -- 1 IP address (1 host up) scanned in 12.58 seconds

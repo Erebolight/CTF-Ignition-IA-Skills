@@ -1,0 +1,8 @@
+/admin -> 200
+/admin/ -> 200
+/customer/account/login -> 200
+/checkout/cart -> 200
+/setup/ -> 200
+/downloader/ -> 404
+/rest/V1/ -> 404
+/rest/all/schema -> 200
