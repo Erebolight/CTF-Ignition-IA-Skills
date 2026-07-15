@@ -3,7 +3,7 @@
 - **Objetivo:** ignition.htb (10.129.1.27)
 - **Fecha:** 2026-07-14
 - **Alcance:** Máquina de laboratorio autorizada (Hack The Box), pentest consentido.
-- **Tester:** yguzman@andamiosatlas.com
+- **Tester:** Javier Mauricio Carrasco Guzman
 - **Metodología:** OWASP WSTG (skill `performing-web-application-penetration-test`)
 
 ---
